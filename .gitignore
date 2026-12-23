@@ -1,0 +1,7 @@
+# Rust build artifacts
+src/*/target/
+target/
+Cargo.lock.orig
+
+# OS
+.DS_Store
