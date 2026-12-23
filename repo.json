@@ -4,27 +4,6 @@
   "description": "Official ZeroStream extensions - Rust-powered providers for the ZeroStream app",
   "extensions": [
     {
-      "id": "bilibili",
-      "name": "Bilibili.tv",
-      "version": "1.0.0",
-      "language": "multi",
-      "description": "Anime, series and videos from Bilibili.tv (international). DASH + HLS streams with subtitles. Some titles are region-locked or premium.",
-      "file": "extensions/bilibili-1.0.0.zs",
-      "size": 1080920,
-      "sha256": "9f4172900484ef2d058fedadea99fbc6e65f88c1010df8b91a3d76b1bf126dcd",
-      "icon": "icons/bilibili.png"
-    },
-    {
-      "id": "demo",
-      "name": "ZeroStream Demo",
-      "version": "1.0.0",
-      "language": "en",
-      "description": "Demo extension with a sample catalog and public test streams",
-      "file": "extensions/demo-extension-1.0.0.zs",
-      "size": 156504,
-      "sha256": "321ec288a6c9ef568117909d51a7db5ba66a42e1df5e065e27ab9398a4abfc13"
-    },
-    {
       "id": "movielinkbd",
       "name": "MovieLinkBD",
       "version": "1.0.0",
