@@ -23,6 +23,17 @@
       "file": "extensions/demo-extension-1.0.0.zs",
       "size": 156504,
       "sha256": "321ec288a6c9ef568117909d51a7db5ba66a42e1df5e065e27ab9398a4abfc13"
+    },
+    {
+      "id": "movielinkbd",
+      "name": "MovieLinkBD",
+      "version": "1.0.0",
+      "language": "bn",
+      "description": "Movies, web series, anime and WWE from MovieLinkBD. Hindi, Bangla and dual-audio releases with HLS and MP4 streams, including subtitles when available.",
+      "file": "extensions/movielinkbd-1.0.0.zs",
+      "size": 1366929,
+      "sha256": "ca80ad5a411e089a83ddda687ba35919e1a235a38239665fe0e12b4ae5d96469",
+      "icon": "icons/movielinkbd.png"
     }
   ]
 }

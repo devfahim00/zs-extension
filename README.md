@@ -19,7 +19,26 @@ https://github.com/devfahim00/zs-extension
 | Extension | Version | Capabilities | Notes |
 | --- | --- | --- | --- |
 | **Bilibili.tv** | 1.0.0 | home · search · details · sources · tv | Anime, series and videos from Bilibili.tv (international gateway). Streams are DASH (m4s video + audio wrapped into an on-demand MPD served from the extension's loopback server) or HLS. Subtitles are attached when available. |
+| **MovieLinkBD** | 1.0.0 | home · search · details · sources · tv | Movies, web series, anime and WWE from MovieLinkBD — Hindi, Bangla and dual-audio releases. HLS and MP4 streams straight from the site's watch frames, subtitles when published. |
 | **ZeroStream Demo** | 1.0.0 | all | Sample catalog + public test streams. Good for checking that installs work. |
+
+### About the MovieLinkBD extension
+
+* The site rotates mirrors; the extension resolves the live mirror through the
+  `movielinkbd.com` hub (most-linked mirror wins) and falls back to the last
+  known mirror, so entries keep working after domain changes.
+* Media ids are site paths (`movie/<key>`, `series/<key>`, `anime/<key>` …);
+  episode ids carry the position suffix `~s<season>e<number>`.
+* Details are scraped from the page (title, poster, genre/language/quality,
+  year, meta description). Episode lists and stream links come from the page's
+  obfuscated inline player manifest (`script#mlbdInlinePlayerData`) or the
+  `window.__PD2` object inside the watch frame.
+* Streams: **HLS Auto** (master `.m3u8`) and **MP4 Original** when published.
+  Subtitle tracks published with the title are attached automatically.
+* The provider bootstraps the site's `mlbd_hp` cookie and the legacy
+  `mg=` download tokens (`/g` endpoint) when the server asks for them.
+* If Cloudflare shows a hard human-verification page, a clear message is
+  returned — retry after the check clears.
 
 ### About the Bilibili.tv extension
 
