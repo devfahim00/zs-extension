@@ -12,19 +12,19 @@
       "adult": true,
       "file": "extensions/desitales-1.0.0.zs",
       "size": 5068196,
-      "sha256": "61ef16a5adc749e53c43d19a50129e0bec444475b4977adea70c1eca685da02f",
+      "sha256": "8783a5a075769255094da4857ef83c751b03e83aa811724e2dd6e567a04a02dc",
       "icon": "icons/desitales.png"
     },
     {
       "id": "movieboxin",
       "name": "MovieBoxIN",
-      "version": "0.3.2",
+      "version": "0.3.3",
       "language": "ta",
       "description": "Movies and TV series from MovieBox / OneRoom API (IN region). Port of CloudStream MovieBoxProviderIN with signed mobile API + web fallbacks.",
       "adult": false,
-      "file": "extensions/movieboxin-0.3.2.zs",
-      "size": 4121394,
-      "sha256": "d5cb0e9cb4a4acfaa0298f3ad1eb84d1608e9c0bfc5dbdbc96f6f47408f78d62",
+      "file": "extensions/movieboxin-0.3.3.zs",
+      "size": 4131096,
+      "sha256": "637c7038fb78c4c4fd577e651d4acb852b65efbff794f32137c0465aa7ad34d4",
       "icon": "icons/movieboxin.png"
     },
     {
@@ -36,7 +36,7 @@
       "adult": false,
       "file": "extensions/movielinkbd-1.0.0.zs",
       "size": 5229385,
-      "sha256": "e012738011ad22a68980b0754363b49bfb6b43e306d3fcce380c170392c7f498",
+      "sha256": "103fe5e7571a662ca6c09a54e27085345e2290241cc0ffde52e5c6dd9ed76b5e",
       "icon": "icons/movielinkbd.png"
     },
     {
@@ -48,7 +48,7 @@
       "adult": true,
       "file": "extensions/videoxxx-1.0.1.zs",
       "size": 5078608,
-      "sha256": "9fbc1ed681056cffe447dff252857b56dbf1e13f3f31bf875b7758a69135969e",
+      "sha256": "3c047bdb15df7f4eb1526c77faba1d8fba14d7ada74b50cd4736f3c849ab6cdf",
       "icon": "icons/videoxxx.png"
     }
   ]
