@@ -3,5 +3,8 @@ src/*/target/
 target/
 Cargo.lock.orig
 
+# Machine-local linker config (see .cargo/config.toml.example)
+**/.cargo/config.toml
+
 # OS
 .DS_Store
