@@ -61,7 +61,7 @@ my-extension.zs
 | `version` | Semver-ish string, compared numerically for updates. |
 | `abiVersion` | Must equal `1` for this app version. |
 | `capabilities` | Which features the extension provides (see §3). |
-| `adult` | Informational flag (reserved). |
+| `adult` | Marks 18+ (adult) content. The app hides adult extensions from repository listings until the user enables adult content in the app (Extensions, Browse, "Adult content"). |
 
 The app validates `manifest.json` **before** loading the library, then calls
 `zs_manifest()` after loading and cross-checks `id`/`abiVersion`. The runtime
@@ -304,6 +304,7 @@ ZeroStream's default repository is
       "version": "1.0.0",
       "language": "en",
       "description": "Demo extension with sample content",
+      "adult": false,
       "file": "extensions/demo-extension-1.0.0.zs",
       "size": 350000,
       "sha256": "…hex…",
@@ -313,6 +314,8 @@ ZeroStream's default repository is
 }
 ```
 
+* `adult` (optional, default `false`) marks 18+ extensions; the app hides
+  them from the list until the user enables adult content in the app.
 * `file` (and `icon`) are resolved **relative to the repo.json URL**; absolute
   URLs are also accepted.
 * `sha256` is verified after download when present.
