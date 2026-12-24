@@ -31,10 +31,20 @@ jobs:
         run: rustup target add aarch64-linux-android
 
       - name: Set up Android NDK
-        uses: nttld/setup-ndk@v1
         id: ndk
-        with:
-          ndk-version: 25.2.9519653
+        run: |
+          set -eu
+          SDK=/usr/local/lib/android/sdk
+          if compgen -G "$SDK/ndk/*" > /dev/null; then
+            NDK=$(ls -d "$SDK"/ndk/* | sort -V | tail -1)
+            echo "Using preinstalled NDK: $NDK"
+          else
+            yes | sdkmanager --licenses > /dev/null || true
+            sdkmanager --install "ndk;25.2.9519653" > /dev/null
+            NDK="$SDK/ndk/25.2.9519653"
+          fi
+          echo "ndk-path=$NDK" >> "$GITHUB_OUTPUT"
+          ls "$NDK/toolchains/llvm/prebuilt/linux-x86_64/bin/" | grep -q aarch64-linux-android24-clang
 
       - name: Cache cargo artifacts
         uses: actions/cache@v4
