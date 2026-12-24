@@ -7,7 +7,9 @@ runtime, then calls a small C ABI. Any language that can produce a
 is Rust.
 
 - **Supported ABI version:** `1`
-- **Supported architecture:** `arm64-v8a` (`aarch64-linux-android`)
+- **Supported architectures:** `arm64-v8a`, `armeabi-v7a`, `x86`, `x86_64` —
+  a package should ship a `.so` for **every** ABI under `libs/<abi>/` so it
+  works on all devices (the app picks the one matching the device)
 
 ---
 
@@ -20,8 +22,14 @@ my-extension.zs
 ├── manifest.json
 ├── icon.png                 (optional, referenced by manifest "icon")
 └── libs/
-    └── arm64-v8a/
-        └── libext_myextension.so     (exactly ONE .so file)
+    ├── arm64-v8a/
+    │   └── libext_myextension.so     (exactly ONE .so file per ABI dir)
+    ├── armeabi-v7a/
+    │   └── libext_myextension.so
+    ├── x86/
+    │   └── libext_myextension.so
+    └── x86_64/
+        └── libext_myextension.so
 ```
 
 ### manifest.json
@@ -236,10 +244,11 @@ Poster/thumbnail URLs must be fetchable by the app without special headers
 ### With cargo-ndk (recommended)
 
 ```bash
-rustup target add aarch64-linux-android
+rustup target add aarch64-linux-android armv7-linux-androideabi \
+                  i686-linux-android x86_64-linux-android
 cargo install cargo-ndk
 cd my-extension
-cargo ndk -t arm64-v8a -o libs build --release
+cargo ndk -t arm64-v8a -t armeabi-v7a -t x86 -t x86_64 -o libs build --release
 ```
 
 ### Without cargo-ndk
@@ -249,17 +258,27 @@ Create `.cargo/config.toml` (see `config.toml.example` in the demo extension):
 ```toml
 [target.aarch64-linux-android]
 linker = "<NDK>/toolchains/llvm/prebuilt/linux-x86_64/bin/aarch64-linux-android24-clang"
+
+[target.armv7-linux-androideabi]
+linker = "<NDK>/toolchains/llvm/prebuilt/linux-x86_64/bin/armv7a-linux-androideabi24-clang"
+
+[target.i686-linux-android]
+linker = "<NDK>/toolchains/llvm/prebuilt/linux-x86_64/bin/i686-linux-android24-clang"
+
+[target.x86_64-linux-android]
+linker = "<NDK>/toolchains/llvm/prebuilt/linux-x86_64/bin/x86_64-linux-android24-clang"
 ```
 
 ```bash
-cargo build --release --target aarch64-linux-android
-# result: target/aarch64-linux-android/release/libext_myext.so
+cargo build --release --target aarch64-linux-android --target armv7-linux-androideabi \
+                         --target i686-linux-android --target x86_64-linux-android
+# results: target/<triple>/release/libext_myext.so
 ```
 
 ### Packaging
 
-Zip `manifest.json` (+ optional `icon.png`) and
-`libs/arm64-v8a/libext_<id>.so`:
+Zip `manifest.json` (+ optional `icon.png`) and one `.so` per ABI under
+`libs/<abi>/` (`arm64-v8a`, `armeabi-v7a`, `x86`, `x86_64`):
 
 ```bash
 python3 package_zs.py   # in examples/demo-extension
