@@ -1,0 +1,11 @@
+# Local cargo linker configuration for aarch64-linux-android.
+#
+# Copy this file to config.toml and point it at your own NDK:
+#   cp config.toml.example config.toml
+# (config.toml is gitignored - CI injects the linker via the
+#  CARGO_TARGET_AARCH64_LINUX_ANDROID_LINKER environment variable instead.)
+#
+# The number in the clang wrapper should match the app's minSdk (24).
+
+[target.aarch64-linux-android]
+linker = "<NDK_PATH>/toolchains/llvm/prebuilt/linux-x86_64/bin/aarch64-linux-android24-clang"

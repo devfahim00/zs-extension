@@ -1,0 +1,12 @@
+{
+  "id": "desitales",
+  "name": "DesiTales",
+  "version": "1.0.0",
+  "abiVersion": 1,
+  "author": "devfahim00",
+  "language": "hi",
+  "description": "Desi Indian adult videos from DesiTales (desitales2.com). Indian sex MMS, bhabhi, bangla, college girl and Pakistani clips with direct CDN MP4 streams.",
+  "adult": true,
+  "icon": "icon.png",
+  "capabilities": { "home": true, "search": true, "details": true, "sources": true, "tv": false }
+}

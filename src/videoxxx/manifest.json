@@ -1,0 +1,12 @@
+{
+  "id": "videoxxx",
+  "name": "VideoXXX",
+  "version": "1.0.0",
+  "abiVersion": 1,
+  "author": "devfahim00",
+  "language": "en",
+  "description": "Adult videos from VideoXXX (videoxxx.sex). Desi, Indian, amateur and international clips with MP4 streams up to 1080p.",
+  "adult": true,
+  "icon": "icon.png",
+  "capabilities": { "home": true, "search": true, "details": true, "sources": true, "tv": false }
+}
