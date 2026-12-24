@@ -21,6 +21,8 @@ News and support: [t.me/projectredfox](https://t.me/projectredfox)
 | Extension | Version | Capabilities | Notes |
 | --- | --- | --- | --- |
 | **MovieLinkBD** | 1.0.0 | home · search · details · sources · tv | Movies, web series, anime and WWE from MovieLinkBD — Hindi, Bangla and dual-audio releases. HLS and MP4 streams straight from the site's watch frames, subtitles when published. |
+| **VideoXXX** | 1.0.0 | home · search · details · sources | Adult videos from videoxxx.sex — desi, Indian, amateur and international clips. MP4 streams up to 1080p with 480p and download alternates. |
+| **DesiTales** | 1.0.0 | home · search · details · sources | Desi Indian adult videos from desitales2.com — Indian sex MMS, bhabhi, bangla, college girl and Pakistani clips, played from direct CDN MP4s. |
 
 ### About the MovieLinkBD extension
 
@@ -36,6 +38,31 @@ News and support: [t.me/projectredfox](https://t.me/projectredfox)
   with subtitles attached automatically.
 * If Cloudflare shows a hard human-verification page, a clear message is
   returned — retry after the check clears.
+
+### About the VideoXXX extension
+
+* Catalog from the videoxxx.sex KVS grids: 14 home sections (Home, Latest
+  Updates, Top Rated, Most Viewed and ten categories) with full pagination
+  and search.
+* Card links are `/z/o.php?...&u=<url>` redirect wrappers; the extension
+  unwraps them (percent-decoded or plain) and strips the `pqr=` tracker, so
+  ids are always clean absolute video URLs.
+* Streams come from the inline player JavaScript — `video_url` (**1080p**),
+  `video_alt_url` (**480p**) — plus `.mp4` download anchors (**Original**)
+  and a `remote_control.php` fallback (**HD**), all with the site referer
+  attached.
+
+### About the DesiTales extension
+
+* Catalog from the desitales2.com `/videos` KVS grids: 14 home sections
+  (Home, Latest Updates, Top Rated, Most Viewed and ten desi categories)
+  with pagination and search; ad tiles are filtered out.
+* The player never exposes stream URLs, so the extension reconstructs them:
+  the `video_id` flashvar plus the screenshots folder — read from
+  `videos_screenshots` paths, `get_file` links or the JSON-LD `contentUrl` —
+  yields the direct CDN file `cdn.desitales2.com/<folder>/<id>/<id>.mp4`.
+* desitales2.com sits behind Cloudflare; when a hard human-verification page
+  appears, a clear message is returned — retry after the check clears.
 
 Not affiliated with any provider. Content belongs to its respective owners.
 
