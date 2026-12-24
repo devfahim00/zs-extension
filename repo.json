@@ -4,6 +4,18 @@
   "description": "Official ZeroStream extensions - Rust-powered providers for the ZeroStream app",
   "extensions": [
     {
+      "id": "ak47sports",
+      "name": "AK47Sports",
+      "version": "1.0.0",
+      "language": "en",
+      "description": "Live sports events (cricket, football and more) plus IPTV channel playlists from AK47Sports. Port of the CloudStream AK47SportsProvider plugin with ClearKey DRM support.",
+      "adult": false,
+      "file": "extensions/ak47sports-1.0.0.zs",
+      "size": 4575429,
+      "sha256": "cccf0acf1cbf877d6bf4dedd49c8915c063a800059018306ab38d20892fb508c",
+      "icon": "icons/ak47sports.png"
+    },
+    {
       "id": "desitales",
       "name": "DesiTales",
       "version": "1.0.0",
@@ -12,7 +24,7 @@
       "adult": true,
       "file": "extensions/desitales-1.0.0.zs",
       "size": 5068196,
-      "sha256": "7364c8dc42868621795f0e203ca34a6b7444778eea14f2f281c6cc77e4ee9541",
+      "sha256": "fc3ea461e237ac151ae3240bef024d6c4d3d54e88a18f09b0b926d8a2ebfb8b5",
       "icon": "icons/desitales.png"
     },
     {
@@ -24,7 +36,7 @@
       "adult": false,
       "file": "extensions/movieboxin-0.3.4.zs",
       "size": 4133130,
-      "sha256": "78fb5c19c1cabcc556c120bc67f0fc59f0d23324044901412bca81d601c5c9fa",
+      "sha256": "6f25bf27aba08e6477e574daa009cfb2329cb357d41da40853e94d625326127c",
       "icon": "icons/movieboxin.png"
     },
     {
@@ -36,7 +48,7 @@
       "adult": false,
       "file": "extensions/movielinkbd-1.0.0.zs",
       "size": 5229385,
-      "sha256": "c669f0414f1a0a72c6acdd84aa90c22d59eae73f3f5b3021c5c4eafea6bf5895",
+      "sha256": "4141d2bf06e4e1c96d7dc06d1147edb012c53b15f4405854e46e8b91f17e24aa",
       "icon": "icons/movielinkbd.png"
     },
     {
@@ -48,7 +60,7 @@
       "adult": true,
       "file": "extensions/videoxxx-1.0.1.zs",
       "size": 5078608,
-      "sha256": "38589f8aea3a96b66ac7fdf36955ec502b80cf8ad0296a6945768b00f166442b",
+      "sha256": "8fd2a941330892e7cd60651ab5eb1c08c243a317cf10906e635a3dc48ca4d357",
       "icon": "icons/videoxxx.png"
     }
   ]
