@@ -11,7 +11,7 @@
       "description": "Desi Indian adult videos from DesiTales (desitales2.com). Indian sex MMS, bhabhi, bangla, college girl and Pakistani clips with direct CDN MP4 streams.",
       "file": "extensions/desitales-1.0.0.zs",
       "size": 5068196,
-      "sha256": "1c9a183da4d7f61e1cc198e11d7018de9044880b53a7941f8053b13abc523c14",
+      "sha256": "58269defba368864be596837a623a5c29aec82386c57f126f79a9ce3cb8e0e1c",
       "icon": "icons/desitales.png"
     },
     {
@@ -22,18 +22,18 @@
       "description": "Movies, web series, anime and WWE from MovieLinkBD (movielinkbd.com). Hindi, Bangla and dual-audio releases with HLS and MP4 streams.",
       "file": "extensions/movielinkbd-1.0.0.zs",
       "size": 5229385,
-      "sha256": "f0efaf6937a8acbdcd1cad9cf30ca89cab88f462e11bed7d6c3f2b53ebb5c8b5",
+      "sha256": "bb2f0ddaa3630f0fffc10a88649b071089da71663a6a7c6947d9a9afbc13b484",
       "icon": "icons/movielinkbd.png"
     },
     {
       "id": "videoxxx",
       "name": "VideoXXX",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "language": "en",
       "description": "Adult videos from VideoXXX (videoxxx.sex). Desi, Indian, amateur and international clips with MP4 streams up to 1080p.",
-      "file": "extensions/videoxxx-1.0.0.zs",
-      "size": 5078620,
-      "sha256": "8535037edd32e59e3ba300063f8b7db68f3731e2be72ab39dd936c3b703f139d",
+      "file": "extensions/videoxxx-1.0.1.zs",
+      "size": 5078608,
+      "sha256": "0d7b99524a4edc6dca1ba2aea92e26abfe457cb5b33ba7a7f83b5a5c6a16a5ff",
       "icon": "icons/videoxxx.png"
     }
   ]
