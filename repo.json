@@ -12,7 +12,7 @@
       "adult": false,
       "file": "extensions/ak47sports-1.0.0.zs",
       "size": 4575429,
-      "sha256": "cccf0acf1cbf877d6bf4dedd49c8915c063a800059018306ab38d20892fb508c",
+      "sha256": "bca696266a7b6526c84ca99f6f4c5ecead88c9a96802849164161520a728e0b7",
       "icon": "icons/ak47sports.png"
     },
     {
@@ -24,7 +24,7 @@
       "adult": true,
       "file": "extensions/desitales-1.0.0.zs",
       "size": 5068196,
-      "sha256": "fc3ea461e237ac151ae3240bef024d6c4d3d54e88a18f09b0b926d8a2ebfb8b5",
+      "sha256": "7eba73a529587129edf60918ad64b13969a1ccc95b661746ef4113ea3b113e31",
       "icon": "icons/desitales.png"
     },
     {
@@ -35,8 +35,8 @@
       "description": "Movies and TV series from MovieBox / OneRoom API (IN region). Port of CloudStream MovieBoxProviderIN with signed mobile API + web fallbacks.",
       "adult": false,
       "file": "extensions/movieboxin-0.3.4.zs",
-      "size": 4133130,
-      "sha256": "6f25bf27aba08e6477e574daa009cfb2329cb357d41da40853e94d625326127c",
+      "size": 4133166,
+      "sha256": "e09c355264cfcd127e1fcd544913f85f3ea7cb92ad4622540ac72d93f84a209e",
       "icon": "icons/movieboxin.png"
     },
     {
@@ -48,20 +48,8 @@
       "adult": false,
       "file": "extensions/movielinkbd-1.0.0.zs",
       "size": 5229385,
-      "sha256": "4141d2bf06e4e1c96d7dc06d1147edb012c53b15f4405854e46e8b91f17e24aa",
+      "sha256": "14e87d5f937b207e7103533bfce36f2dbb91fe157bdc06f3458bf1820e78cf8b",
       "icon": "icons/movielinkbd.png"
-    },
-    {
-      "id": "videoxxx",
-      "name": "VideoXXX",
-      "version": "1.0.1",
-      "language": "en",
-      "description": "Adult videos from VideoXXX (videoxxx.sex). Desi, Indian, amateur and international clips with MP4 streams up to 1080p.",
-      "adult": true,
-      "file": "extensions/videoxxx-1.0.1.zs",
-      "size": 5078608,
-      "sha256": "8fd2a941330892e7cd60651ab5eb1c08c243a317cf10906e635a3dc48ca4d357",
-      "icon": "icons/videoxxx.png"
     }
   ]
 }
